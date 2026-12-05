@@ -28,9 +28,9 @@ would inflate the score. The metric is accuracy, the one Kaggle uses. Higher is 
 
 The full table is in [`reports/cv_results.csv`](reports/cv_results.csv).
 
-**Kaggle public leaderboard:** _to be added after submission._
+**Kaggle public leaderboard: 0.80500 accuracy** for the ensemble submission.
 An earlier version of this project (separate notebooks per model, a single random hold-out split) scored 0.80289 with
-gradient boosting.
+gradient boosting. The cross-validation score is about 1 point higher than the leaderboard score, a usual gap for this competition.
 
 ## Key findings
 
