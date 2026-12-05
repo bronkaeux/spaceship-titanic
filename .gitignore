@@ -8,7 +8,6 @@ venv/
 .ipynb_checkpoints/
 
 # Model and run artefacts
-catboost_info/
 submissions/
 *.pkl
 *.joblib
