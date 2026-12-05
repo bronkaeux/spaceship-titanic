@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model and run artefacts
+catboost_info/
+submissions/
+*.pkl
+*.joblib
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
