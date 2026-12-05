@@ -1,0 +1,12 @@
+model,cv_accuracy,cv_std
+CatBoost,0.8163,0.0068
+Ensemble (CatBoost + XGBoost + GradientBoosting),0.8159,
+XGBoost,0.8144,0.0097
+GradientBoosting,0.8127,0.0091
+LightGBM,0.8125,0.0072
+RandomForest,0.8102,0.0059
+SVC,0.8003,0.0074
+AdaBoost,0.7898,0.011
+DecisionTree,0.7836,0.009
+KNN,0.782,0.005
+LogisticRegression,0.7757,0.0062
