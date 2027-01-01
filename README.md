@@ -20,6 +20,9 @@ Kaggle public leaderboard scores of my submissions (the files are in [`preds/`](
 | Decision Tree | [`05_decision_tree`](notebooks/05_decision_tree.ipynb) | 0.78466 |
 | KNN (k=7) | [`03_knn`](notebooks/03_knn.ipynb) | 0.77343 |
 
+The Gradient Boosting notebook was updated after the submission: the number of trees is now chosen by cross-validation
+(100 instead of 125), so its new predictions differ slightly from `preds/80289_gr_b.csv`.
+
 ## Data preparation and findings
 
 All cleaning and feature engineering is in [`01_data_preparation`](notebooks/01_data_preparation.ipynb):
